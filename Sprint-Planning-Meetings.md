@@ -3,7 +3,7 @@
 **Date:** January 21st, 2025
 
 ### To-Do
--**Unassigned:** UI Component Library, Project Gallery, Expert Profile Templates, Base App Navigation Structure, Landing Page
+- **Unassigned:** UI Component Library, Project Gallery, Expert Profile Templates, Base App Navigation Structure, Landing Page
 
 -**Shahab:** Firebase setup, Database schema design, Authentication endpoints implementation, review of App architecture diagrams
 
