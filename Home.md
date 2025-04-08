@@ -10,7 +10,7 @@
 
 ## Team Members
 
-- **Shahab Alriyashi** – Backend API + Firebase – [[@shab2022](https://github.com/shab2022)] 
+- **Shahab Alriyashi** – Backend API + Firebase – [@shab2022](https://github.com/shab2022)]
 - **Keenan Dalati** – Frontend – [[@Keekee810](https://github.com/Keekee810)]
 - **Warif Hussini** – Backend + Auth – [[@Waroof](https://github.com/Waroof)]
 - **Anas Khouja** – Frontend – [[@anaskhouja](https://github.com/anaskhouja)]
