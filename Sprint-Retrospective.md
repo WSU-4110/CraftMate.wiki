@@ -5,9 +5,10 @@
 
 ### Individuals
 
-- #### Shahab <br> **Start Doing:** Implement expert matching algorithm with more sophisticated criteria, optimize database queries<br>
-**Keep Doing:** Creating robust Firebase structure, maintaining security practices<br>
-**Stop Doing:** Working in isolation without regular check-ins
+- #### Shahab 
+  - **Start Doing:** Implement expert matching algorithm with more sophisticated criteria, optimize database queries<br>
+  - **Keep Doing:** Creating robust Firebase structure, maintaining security practices<br>
+  - **Stop Doing:** Working in isolation without regular check-ins
 
 - #### Keenan
 **Start Doing:** Create more comprehensive UI component library, implement user profile customization
