@@ -13,7 +13,7 @@
 
 - **Anas:** Navigation setup (React Navigation), UI component development, App theme and styling guidelines
 
-- **Darick:** Project setup (React Native/Expo), CI/CD pipeline, App architecture diagrams
+- **Darick:** Project setup (React Native/Expo), App architecture diagrams
 
 - **Everyone:** Requirements review, Git workflow setup
 
