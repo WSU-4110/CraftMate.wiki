@@ -4,15 +4,14 @@
 
 * Members produced functional requirements for the project
 * Team members introduced themselves and discussed their technical backgrounds
-* Established Darick Le as Project Lead
-* Defined the project scope for CraftMate: a DIY assistance platform connecting enthusiasts with experts
+* Defined the project scope for CraftMate.
 
 ## 1/21 SRS Meeting 2
 **Attendees:** Shahab Alriyashi, Keenan Dalati, Warif Hussini, Anas Khouja, Darick Le  
 **Date:** January 21th, 2025
 
 * Members produced non-functional requirements for the project
-* Members added issues to Github and assigned them to Sprint 1
+* Members added issues to Github and assigned them to according to sprint
 * Selected React Native and Expo for frontend development
 * Selected Firebase for backend services and Twilio for video/chat functionality
 * Created initial GitHub repository structure
