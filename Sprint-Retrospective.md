@@ -26,7 +26,7 @@
   - **Stop Doing:** Last minute styling changes without team review
 
 - #### Darick
-  - **Start Doing:** Implement Twilio video call functionality, create expert-DIYer connection flow
+  - **Start Doing:** Create expert-DIYer connection flow, aid in areas where others are behind
   - **Keep Doing:** Coordinating team efforts, maintaining project timeline
   - **Stop Doing:** Taking on too many tasks simultaneously
 
@@ -42,12 +42,12 @@
 ### Individuals
 
 - #### Shahab
-  - **Start Doing:** Implement advanced analytics to track user engagement and project completion rates
+  - **Start Doing:** Implement backend for chat and video functionality
   - **Continue Doing:** Optimizing database queries, maintaining Firebase structure
   - **Stop Doing:** Postponing documentation updates
 
 - #### Keenan
-  - **Start Doing:** Create polished onboarding experience, implement ratings and reviews UI
+  - **Start Doing:** Create polished onboarding experience, implement search algorithms
   - **Continue Doing:** Building reusable UI components, maintaining design system
   - **Stop Doing:** Making design decisions without consulting the team
 
@@ -63,7 +63,7 @@
 
 - #### Darick
   - **Start Doing:** Prepare app for deployment, implement expert availability system
-  - **Continue Doing:** Coordinating Twilio integration, maintaining project timeline
+  - **Continue Doing:** Maintaining project timeline, adding clear documentation, work on any delayed features
   - **Stop Doing:** Letting technical debt accumulate to meet deadlines
 
 ### Group
