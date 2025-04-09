@@ -13,7 +13,7 @@
 
 - **Anas:** Navigation setup (React Navigation), UI component development, App theme and styling guidelines
 
-- **Darick:** Project setup (React Native/Expo), CI/CD pipeline, Twilio integration research, App architecture diagrams
+- **Darick:** Project setup (React Native/Expo), CI/CD pipeline, App architecture diagrams
 
 - **Everyone:** Requirements review, Git workflow setup
 
@@ -42,7 +42,7 @@
 
 - **Anas:** Home feed implementation, Project browsing interface, Search and filter functionality
 
-- **Darick:** Twilio chat integration, Expert-DIYer connection flow, App performance optimization
+- **Darick:** Expert-DIYer connection flow, App performance optimization
 
 ## Sprint 3
 **Attendees:** Shahab, Keenan, Warif, Anas, Darick  
@@ -64,4 +64,4 @@
 
 - **Anas:** Finalize search and discovery features, implement project showcase gallery, accessibility improvements
 
-- **Darick:** Complete Twilio video integration, implement expert availability system, prepare deployment infrastructure, final testing coordination
+- **Darick:** Implement expert availability system, prepare deployment infrastructure, final testing coordination
