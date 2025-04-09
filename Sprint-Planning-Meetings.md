@@ -60,8 +60,8 @@
 
 - **Keenan:** Finalize UI/UX across all screens, implement ratings and reviews system, create onboarding experience
 
-- **Warif:** Complete notification system, implement account settings/privacy controls, security audit, anonymous browsing mode
+- **Warif:** Complete notification system, implement account settings/privacy controls, security audit
 
-- **Anas:** Finalize search and discovery features, implement project showcase gallery, accessibility improvements
+- **Anas:** Finalize search and discovery features, implement project showcase gallery
 
 - **Darick:** Implement expert availability system, prepare deployment infrastructure, final testing coordination
