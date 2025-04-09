@@ -4,7 +4,7 @@
 
 * Members produced functional requirements for the project
 * Team members introduced themselves and discussed their technical backgrounds
-* Defined the project scope for CraftMate.
+* Defined the project scope for CraftMate
 
 ## 1/21 SRS Meeting 2
 **Attendees:** Shahab Alriyashi, Keenan Dalati, Warif Hussini, Anas Khouja, Darick Le  
@@ -22,7 +22,7 @@
 
 * Members discussed progress for Sprint 1
 * **Sprint 1 Progress and Todo**
-  * Shahab: Setup Firebase project, implement database schema, user authentication
+  * Shahab: Research more about Firebase, implement database schema, user authentication
   * Keenan: Create UI wireframes, develop home screen components
   * Warif: Setup authentication flow, create user registration endpoints
   * Anas: Design UI component library, implement navigation structure
@@ -45,7 +45,7 @@
   * Darick: Set up project repository, configured Expo environment, created documentation
 * **Sprint 1 Todo**
   * Shahab: Connect database functions to UI components
-  * Keenan: Finish home screen implementation and start on profile screens
+  * Keenan: Finish home screen implementation and start on chat screens
   * Warif: Complete authentication flow including login and signup
   * Anas: Implement main screen layouts according to wireframes
   * Darick: Research Twilio integration, begin expert matching algorithm
@@ -60,13 +60,13 @@
   * Keenan: Developed user profile screens and post creation interface
   * Warif: Completed basic authentication system with login/signup flows
   * Anas: Created home feed layout with post viewing functionality
-  * Darick: Tested initial Twilio connection, designed expert matching algorithm
+  * Darick: Updated the UI, add additional user error handling
 * **Sprint 2 Todo**
   * Shahab: Create database queries for project retrieval and filtering
   * Keenan: Implement project creation and editing interfaces
-  * Warif: Add password reset functionality, implement user roles
+  * Warif: Implement user roles
   * Anas: Connect home feed to live data from Firebase
-  * Darick: Begin Twilio video call implementation, refine matching algorithm
+  * Darick: Upon further research, decide to pivot away from Twilio for cost reasons, research alternatives
 
 ## 2/25 Scrum Meeting
 **Attendees:** Shahab Alriyashi, Keenan Dalati, Warif Hussini, Anas Khouja, Darick Le  
@@ -78,13 +78,13 @@
   * Keenan: Completed user profile UI, finished project creation form
   * Warif: Authentication system working with Firebase, login/signup flows complete
   * Anas: Home feed displaying data from Firebase, post component design finalized
-  * Darick: Successfully integrated Twilio, expert matching system designed
+  * Darick: Improve UI, add more properties to users
 * **Sprint 2 Todo**
-  * Shahab: Implement expert matching API and database functions
-  * Keenan: Create expert profile view and rating system
+  * Shahab: Implement API and database functions
+  * Keenan: Implement search functionality and category filtering
   * Warif: Develop notification system for new messages and requests
-  * Anas: Implement search functionality and category filtering
-  * Darick: Complete Twilio video call integration and chat functionality
+  * Anas: Create expert profile view and rating system
+  * Darick: Add additional pages/links to free up clutter
 
 ## 3/18 Scrum Meeting
 **Attendees:** Shahab Alriyashi, Keenan Dalati, Warif Hussini, Anas Khouja, Darick Le  
@@ -96,13 +96,13 @@
   * Keenan: Expert profiles displaying skills and availability
   * Warif: Push notification system implemented for new messages
   * Anas: Search functionality working with multiple filters
-  * Darick: Twilio video calls working in test environment
+  * Darick: Improve filtering data algorithm, Update/add documentation
 * **Sprint 3 Todo**
   * Shahab: Connect expert matching to frontend, optimize search queries
   * Keenan: Complete rating system and review submission
   * Warif: Finalize notification delivery for all event types
   * Anas: Improve search performance, add category browsing
-  * Darick: Fix video call quality issues, implement chat messaging UI
+  * Darick: Fix bug pertaining to images not displaying properly
 
 ## 3/25 Scrum Meeting
 **Attendees:** Shahab Alriyashi, Keenan Dalati, Warif Hussini, Anas Khouja, Darick Le  
@@ -114,13 +114,13 @@
   * Keenan: Rating system and review submission implemented
   * Warif: Notification system working for all event types
   * Anas: Search performance improved, category browsing added
-  * Darick: Video call quality issues resolved, chat messaging UI implemented
+  * Darick: Images now display correctly, stored within firebase using base64 encryption
 * **Sprint 3 Todo**
   * Shahab: Performance optimization for Firebase queries, security rules
   * Keenan: UI polish and consistency across all screens
   * Warif: Bug fixes for authentication edge cases, implement account deletion
   * Anas: Accessibility improvements, responsive design fixes
-  * Darick: Final testing coordination, documentation, deployment preparation
+  * Darick: Add threaded comments to posts section
 
 ## 4/1 Scrum Meeting
 **Attendees:** Shahab Alriyashi, Keenan Dalati, Warif Hussini, Anas Khouja, Darick Le  
@@ -132,7 +132,7 @@
   * Keenan: UI polished and consistent across screens
   * Warif: Authentication edge cases fixed, account deletion implemented
   * Anas: Accessibility improvements made, responsive design fixed
-  * Darick: Testing coordination ongoing, documentation updated
+  * Darick: Implemented threaded comments within posts page
 * **Final Sprint Todo**
   * Shahab: Final security audits, database cleanup
   * Keenan: Address any remaining UI issues from user testing
