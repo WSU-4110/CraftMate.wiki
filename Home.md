@@ -1,4 +1,4 @@
-# CraftMate – DIY Help, On Demandhttps://github.com/WSU-4110/CraftMate/wiki/_new
+# CraftMate – DIY Help, On Demand
 
 CraftMate is a mobile app that connects DIYers with experts for live chat and video support. Whether you're working on woodworking, electronics, crafts, or home improvement, CraftMate makes it easy to get real-time guidance and complete your projects with confidence.
 
