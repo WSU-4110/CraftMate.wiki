@@ -114,7 +114,7 @@
   * Keenan: Rating system and review submission implemented
   * Warif: Notification system working for all event types
   * Anas: Search performance improved, category browsing added
-  * Darick: Images now display correctly, stored within firebase using base64 encryption
+  * Darick: Images now display correctly, stored within firebase using base64 encoding
 * **Sprint 3 Todo**
   * Shahab: Performance optimization for Firebase queries, security rules
   * Keenan: UI polish and consistency across all screens
