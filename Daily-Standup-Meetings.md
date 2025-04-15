@@ -1,6 +1,6 @@
 ## 1/16 SRS Meeting
 **Attendees:** Shahab Alriyashi, Keenan Dalati, Warif Hussini, Anas Khouja, Darick Le  
-**Date:** January 5th, 2025
+**Date:** January 16th, 2025
 
 * Members produced functional requirements for the project
 * Team members introduced themselves and discussed their technical backgrounds
