@@ -146,14 +146,14 @@
 
 * Members discussed progress for final sprint
 * **Final Sprint Progress**
-  * Shahab: 
-  * Keenan:
-  * Warif:
-  * Anas: 
-  * Darick: 
+  * Shahab: Back end updates. 
+  * Keenan: Fixed comments and implemented debugged the comment section. 
+  * Warif: Worked with Shahab to create data storage for real time messaging. 
+  * Anas: UI updates to the profile section. 
+  * Darick: Added more features that were not priority. 
 * **Final Sprint Todo**
-  * Shahab: 
-  * Keenan: 
-  * Warif: 
-  * Anas: 
-  * Darick: 
+  * Shahab: Implemented back end for video calling using external API
+  * Keenan: Further improved messaging component by updating the user interface. 
+  * Warif: Small UI updates and bug fixes. 
+  * Anas: Appointment screen for professionals to see what are they upcoming appointments. 
+  * Darick: Finalizing the documentation.
