@@ -139,3 +139,21 @@
   * Warif: Final authentication testing, verify security measures
   * Anas: Last UI tweaks based on testing feedback
   * Darick: Complete documentation, prepare final presentation
+
+## 4/8 Scrum Meeting
+**Attendees:** Shahab Alriyashi, Keenan Dalati, Warif Hussini, Anas Khouja, Darick Le  
+**Date:** April 8th, 2025
+
+* Members discussed progress for final sprint
+* **Final Sprint Progress**
+  * Shahab: 
+  * Keenan:
+  * Warif:
+  * Anas: 
+  * Darick: 
+* **Final Sprint Todo**
+  * Shahab: 
+  * Keenan: 
+  * Warif: 
+  * Anas: 
+  * Darick: 
